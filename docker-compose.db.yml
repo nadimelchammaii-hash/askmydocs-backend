@@ -11,7 +11,7 @@ name: askmydocs
 services:
   db:
     # Pinned pgvector release on PostgreSQL 18 so rebuilds are reproducible.
-    image: pgvector/pgvector:0.8.7-pg18
+    image: pgvector/pgvector:1.0.0-pg18
     container_name: askmydocs-db
     restart: unless-stopped
     environment:
